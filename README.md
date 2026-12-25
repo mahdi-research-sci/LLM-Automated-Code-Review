@@ -95,21 +95,6 @@ Potential evaluation dimensions include:
 
 The evaluation strategy will consider comparisons between baseline LLM approaches and context-aware or multi-role approaches.
 
-## Research Roadmap
-
-The project is planned to evolve through the following stages:
-
-- [x] Initial literature review and research topic selection
-- [x] Academic presentation and conceptual research analysis
-- [ ] Extended literature review and research question formulation
-- [ ] Dataset identification and preprocessing
-- [ ] Baseline implementation
-- [ ] Code slicing and context extraction
-- [ ] Multi-role LLM implementation
-- [ ] False positive filtering
-- [ ] Experimental evaluation and ablation studies
-- [ ] Result analysis and research documentation
-- [ ] Preparation of a potential research publication
 
 ## Repository Structure
 
@@ -160,13 +145,7 @@ LLM-Automated-Code-Review/
 
 *The repository structure represents the planned organization of the project and will evolve as implementation progresses.*
 
-## Current Status
 
-**Research and literature review in progress.**
-
-The current stage focuses on understanding existing research, identifying methodological challenges, and developing a foundation for future implementation and empirical evaluation.
-
-Implementation, datasets, and experimental results will be added progressively as the research advances.
 
 ## Key References
 
